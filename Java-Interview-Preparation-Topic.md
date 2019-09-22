@@ -3,3 +3,4 @@
 2. Maven Build life-cycle
 3. Maven Repo (https://www.youtube.com/watch?v=m_eWc9pjyg4&list=PLEAQNNR8IlB7uvr8EJbCNJq2I82A8cqE7&index=9)
 
+Note: Spring Boot with microservice: https://www.youtube.com/watch?v=TBM2NQlahTw&list=PLQaBzcRBHtnNH2Cjn9w3Dyap4IYookqsb
