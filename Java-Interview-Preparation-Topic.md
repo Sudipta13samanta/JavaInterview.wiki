@@ -6,3 +6,5 @@
 Note: Spring Boot with microservice: 
 https://www.youtube.com/watch?v=TBM2NQlahTw&list=PLQaBzcRBHtnNH2Cjn9w3Dyap4IYookqsb
 https://www.youtube.com/watch?v=FRw5j5FqdL0&list=PL73qvSDlAVVh4QHMkO2gM52deldy64n45
+
+https://www.youtube.com/watch?v=wjqBxJX35fU&list=PLBBog2r6uMCQK3KnO2iVs66OnP-V8GiTM&index=8
