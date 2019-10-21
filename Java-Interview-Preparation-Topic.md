@@ -33,3 +33,17 @@ http://blog.codepath.com/2013/01/06/asynchronous-processing-in-web-applications-
 http://highscalability.com/blog/2012/12/17/11-uses-for-the-humble-presents-queue-er-message-queue.html
 https://www.cloudamqp.com/blog/2014-12-03-what-is-message-queuing.html
 https://www.rabbitmq.com/getstarted.html
+
+Database Sharding:
+https://medium.com/@jeeyoungk/how-sharding-works-b4dec46b3f6
+https://medium.com/@jeeyoungk/why-i-love-databases-1d4cc433685f
+https://www.quora.com/What-is-the-difference-between-consistent-hashing-and-sharding-in-a-distributed-system
+https://en.wikipedia.org/wiki/Partition_(database
+
+Netflix onboard new content:
+https://medium.com/netflix-techblog/high-quality-video-encoding-at-scale-d159db052746
+https://medium.com/netflix-techblog/optimized-shot-based-encodes-now-streaming-4b9464204830
+https://medium.com/netflix-techblog/tagged/video-encoding
+https://medium.com/netflix-techblog/tagged/stream-processing
+https://medium.com/netflix-techblog/keystone-real-time-stream-processing-platform-a3ee651812a
+https://media.netflix.com/en/company-blog/how-netflix-works-with-isps-around-the-globe-to-deliver-a-great-viewing-experience
